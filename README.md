@@ -74,3 +74,16 @@ Currently, the program offers two color schemes (Classic and Dark). You can crea
 
 Using the "View" menu you can hide panels you don't need.
 In the "Tools" menu there is a function to automatically replace the transparent background with the color you need.
+
+# Storyboard tool (HTML prototype)
+
+The repository includes a standalone HTML prototype for a video storyboard helper located at `BooruDatasetTagManager/storyboard_tool.html`. It runs entirely in the browser with no server component.
+
+**Run it locally**
+
+1. Open the file directly in a modern browser (Chrome/Edge/Firefox). Double-clicking the file from your file manager is sufficient.
+2. Drag a video into the upload box or click to choose a file.
+3. Use the "基础抽帧" tab for fixed-interval captures or the "智能镜头检测" tab for change-detection captures.
+4. Export screenshots as a ZIP or generate an Excel storyboard via the footer buttons.
+
+> The page pulls JSZip, FileSaver, and ExcelJS from public CDNs. If you need offline use, download those libraries and update the `<script>` tags to reference the local copies.
